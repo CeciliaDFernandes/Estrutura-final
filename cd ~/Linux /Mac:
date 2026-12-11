@@ -1,0 +1,5 @@
+mkdir projeto-web2
+cd projeto-web2
+mkdir backend
+mkdir -p frontend/styles frontend/scripts
+mkdir docs
