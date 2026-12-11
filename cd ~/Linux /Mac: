@@ -1,5 +1,7 @@
-mkdir projeto-web2
-cd projeto-web2
-mkdir backend
-mkdir -p frontend/styles frontend/scripts
-mkdir docs
+touch backend/server.js
+touch frontend/index.html
+touch frontend/styles/styles.css
+touch frontend/scripts/app.js
+touch docs/diagrama.md
+touch docs/api.md
+touch package.json .gitignore README.md
