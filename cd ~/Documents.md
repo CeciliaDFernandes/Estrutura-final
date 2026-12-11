@@ -1,7 +1,9 @@
-mkdir projeto-web2
-cd projeto-web2
-mkdir backend
-mkdir frontend
-mkdir frontend\styles
-mkdir frontend\scripts
-mkdir docs
+New-Item backend\server.js -ItemType File
+New-Item frontend\index.html -ItemType File
+New-Item frontend\styles\styles.css -ItemType File
+New-Item frontend\scripts\app.js -ItemType File
+New-Item docs\diagrama.md -ItemType File
+New-Item docs\api.md -ItemType File
+New-Item package.json -ItemType File
+New-Item .gitignore -ItemType File
+New-Item README.md -ItemType File
